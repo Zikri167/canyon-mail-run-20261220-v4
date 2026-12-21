@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canyon Mail Run — the evening mail at sunset</title>
+<meta name="description" content="Fly a vintage twin-engine mail plane down a red-rock canyon at sunset: golden rings over a turquoise river, a parachute crate drop on an oasis town, a waterfall photograph, and a landing on the plateau strip.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #2a1a20;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #game {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  #fallback {
+    position: fixed;
+    inset: 0;
+    display: none;
+    place-items: center;
+    color: #fff3da;
+    background: linear-gradient(#7d7fae, #f6b183);
+    text-align: center;
+    padding: 2rem;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Canyon Mail Run flight game"></canvas>
+<div id="fallback">
+  <div>
+    <h1>Canyon Mail Run</h1>
+    <p>This flight needs JavaScript and a desktop browser. The evening mail will wait.</p>
+  </div>
+</div>
+<noscript><style>#fallback { display: grid; }</style></noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
